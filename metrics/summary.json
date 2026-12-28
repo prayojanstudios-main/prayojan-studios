@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-12-28",
+  "studio": {
+    "implementation": 72945,
+    "files": 692,
+    "validation_files": 208,
+    "test_markers": 1881,
+    "validation": 39399,
+    "lines": 112344,
+    "languages": {
+      "Kotlin": 46317,
+      "JavaScript": 40450,
+      "TypeScript": 15148,
+      "C++": 4268,
+      "Java": 2356,
+      "Swift": 2145,
+      "Python": 1660
+    }
+  },
+  "prayojan": {
+    "implementation": 37883,
+    "files": 333,
+    "validation_files": 135,
+    "test_markers": 1386,
+    "validation": 28122,
+    "lines": 66005,
+    "languages": {
+      "Kotlin": 29856,
+      "JavaScript": 25748,
+      "TypeScript": 7597,
+      "Swift": 2145,
+      "Python": 659
+    }
+  },
+  "commit_days": 60,
+  "tracked_lines": 105153,
+  "supplemental_lines": 7191
+}
